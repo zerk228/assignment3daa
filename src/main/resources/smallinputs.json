@@ -1,0 +1,61 @@
+{
+  "graphs": [
+    {
+      "name": "small_graph_1",
+      "vertices": ["A", "B", "C", "D"],
+      "edges": [
+        {"u": "A", "v": "B", "weight": 3},
+        {"u": "A", "v": "C", "weight": 1},
+        {"u": "B", "v": "C", "weight": 7},
+        {"u": "B", "v": "D", "weight": 5},
+        {"u": "C", "v": "D", "weight": 2}
+      ]
+    },
+    {
+      "name": "small_graph_2",
+      "vertices": ["A", "B", "C", "D"],
+      "edges": [
+        {"u": "A", "v": "B", "weight": 4},
+        {"u": "A", "v": "C", "weight": 2},
+        {"u": "A", "v": "D", "weight": 6},
+        {"u": "B", "v": "C", "weight": 3},
+        {"u": "C", "v": "D", "weight": 5}
+      ]
+    },
+    {
+      "name": "small_graph_3",
+      "vertices": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"u": "A", "v": "B", "weight": 5},
+        {"u": "A", "v": "C", "weight": 2},
+        {"u": "B", "v": "D", "weight": 3},
+        {"u": "C", "v": "D", "weight": 4},
+        {"u": "C", "v": "E", "weight": 6},
+        {"u": "D", "v": "E", "weight": 1}
+      ]
+    },
+    {
+      "name": "small_graph_4",
+      "vertices": ["A", "B", "C", "D"],
+      "edges": [
+        {"u": "A", "v": "B", "weight": 6},
+        {"u": "A", "v": "C", "weight": 5},
+        {"u": "B", "v": "C", "weight": 2},
+        {"u": "B", "v": "D", "weight": 4},
+        {"u": "C", "v": "D", "weight": 3}
+      ]
+    },
+    {
+      "name": "small_graph_5",
+      "vertices": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"u": "A", "v": "B", "weight": 2},
+        {"u": "A", "v": "C", "weight": 3},
+        {"u": "B", "v": "D", "weight": 4},
+        {"u": "C", "v": "D", "weight": 5},
+        {"u": "D", "v": "E", "weight": 1},
+        {"u": "B", "v": "E", "weight": 6}
+      ]
+    }
+  ]
+}
